@@ -3408,6 +3408,16 @@ input, select, textarea {
 				width: 2.25em;
 			}
 
+			#banner .logo .player-logo {
+				border: solid 2px rgba(255, 255, 255, 0.3);
+				border-radius: 100%;
+				display: inline-block;
+				height: 4.5em;
+				object-fit: cover;
+				vertical-align: middle;
+				width: 4.5em;
+			}
+
 		#banner h2 {
 			-moz-transition: opacity 0.5s ease, -moz-transform 0.5s ease, -moz-filter 0.25s ease;
 			-webkit-transition: opacity 0.5s ease, -webkit-transform 0.5s ease, -webkit-filter 0.25s ease;
@@ -3497,6 +3507,10 @@ input, select, textarea {
 
 					#banner .logo .icon {
 						font-size: 1.5em;
+					}
+
+					#banner .logo .player-logo {
+						font-size: 0.75em;
 					}
 
 				#banner h2 {
@@ -3800,10 +3814,15 @@ input, select, textarea {
 					width: 100%;
 				}
 
-			.wrapper.spotlight .content {
-				width: 100%;
-				-ms-flex: 2;
+				.wrapper.spotlight .game-screenshot,
+				.wrapper.spotlight .game-screenshot img {
+					border-radius: 5px;
 			}
+
+				.wrapper.spotlight .content {
+					width: 100%;
+					-ms-flex: 2;
+				}
 
 			.wrapper.spotlight:nth-child(2n - 1) .inner {
 				-moz-flex-direction: row-reverse;
