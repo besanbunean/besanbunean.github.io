@@ -3022,6 +3022,17 @@ input, select, textarea {
 				width: calc(100% + 3.5em);
 			}
 
+				#versions .features article .version-image {
+					height: 14em;
+					overflow: hidden;
+					background-color: #b58863;
+				}
+
+					#versions .features article .version-image img {
+						height: 100%;
+						object-fit: cover;
+					}
+
 				.features article .image img {
 					border-radius: 5px 5px 0 0;
 					width: 100%;
